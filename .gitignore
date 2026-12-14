@@ -1,0 +1,19 @@
+# Local OCR environment, downloaded models and caches
+/.ocr/
+
+# Comic sources, drafts, review files and exports
+/pages/
+/work/
+/output/
+/out/
+/tmp/
+/cbz/
+*.cbz
+*.cbr
+
+# Local tooling and Python caches
+/.ignore
+.env
+.env.*
+__pycache__/
+*.py[cod]
